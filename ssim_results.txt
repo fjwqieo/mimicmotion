@@ -1,0 +1,8 @@
+Evaluating outputs/pose1_bg_upscale.mp4...
+
+[평가 결과] 연속 프레임 간 SSIM (Flickering 지표): 0.9523 / 1.0000
+
+Evaluating outputs/pose1_hybrid.mp4...
+
+[평가 결과] 연속 프레임 간 SSIM (Flickering 지표): 0.9665 / 1.0000
+
